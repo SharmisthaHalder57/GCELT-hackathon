@@ -143,14 +143,14 @@ http://127.0.0.1:5000/
 
 ### 👩‍💻 Contributors
 
--   **Fiza Tasnim**
-  *Role:* Frontend Development & UI Support  
+- **Fiza Tasnim**
+   *Role:* Frontend Development & UI Support  
 
 - **Divya Mondal** 
-  *Role:* Research, Documentation & Feature Ideation  
+   *Role:* Research, Documentation & Feature Ideation  
 
 - **Srineeja Bhowmick**  
-  *Role:* Testing, Debugging & Feature Validation  
+   *Role:* Testing, Debugging & Feature Validation  
 
 ---
 
