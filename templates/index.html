@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emergency Voice Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="box">
+    <h2>🚨 Emergency Voice Assistant</h2>
+
+    <button onclick="startListening()">🎤 Start Listening</button>
+
+    <p><strong>You said:</strong></p>
+    <p id="user">---</p>
+
+    <p><strong>Assistant says:</strong></p>
+    <p id="assistant">---</p>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
