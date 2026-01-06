@@ -1,52 +1,117 @@
 # 🚨 Smart Emergency Voice Assistant
 
-A Python-based Smart Emergency Voice Assistant that listens to user voice input and provides immediate first-aid and emergency response instructions.  
-Built using Flask and Google Speech Recognition as part of an **Open Innovation Hackathon**.
+A **Mobile-Friendly Smart Emergency Voice Assistant** that enables users to speak an emergency situation and instantly receive first-aid and emergency guidance.  
+The system is designed to work seamlessly on **mobile browsers** and was developed as part of an **Open Innovation Hackathon**.
 
 ---
 
 ## 🧩 Problem Statement
-During emergency situations, people often panic and are unable to quickly search for correct first-aid steps or emergency actions. Delays and misinformation can worsen the situation and lead to serious consequences.
+
+During emergency situations, people often panic and are unable to quickly search for correct first-aid steps or emergency actions.  
+Typing, reading, and deciding under stress causes delays, which can worsen the situation and lead to serious consequences.
 
 ---
 
 ## 💡 Solution
-The Smart Emergency Voice Assistant provides a hands-free, voice-based solution that:
-- Listens to the user's voice
-- Identifies the type of emergency
-- Responds immediately with step-by-step emergency instructions
-- Speaks the response aloud for quick action
 
-This reduces response time and helps users take the right action during critical moments.
+The Smart Emergency Voice Assistant provides a **hands-free, voice-based solution** that:
+
+- Captures emergency input through **voice**
+- Identifies the type of emergency
+- Provides **instant first-aid instructions**
+- Speaks the response aloud for quick action
+- Works smoothly on **mobile browsers**
+- Can be accessed remotely using **ngrok**
+
+This significantly reduces response time and helps users take the right action during critical moments.
 
 ---
 
 ## ✨ Key Features
+
 - 🎙️ Voice-based emergency detection  
-- 🧠 Emergency type recognition (Fire, Bleeding, Fainting, Accident)  
+- 🧠 Emergency type recognition (Fire, Bleeding, Accident, Fainting, Burns, Seizure, Poisoning, Chest Pain, etc.)  
 - 🔊 Text-to-Speech emergency instructions  
+- 📱 Fully mobile-friendly web interface  
 - 🌐 Flask-based backend  
 - ⚡ Real-time response system  
+- 🔐 Secure mobile access using **ngrok (HTTPS)**  
 
 ---
 
 ## 🛠️ Technologies Used
+
 - **Python**
 - **Flask** – Backend framework
-- **Google Speech Recognition API** – Voice-to-text conversion
-- **pyttsx3** – Text-to-Speech
+- **Google Speech Recognition (Browser Web Speech API)** – Voice-to-text on mobile
+- **Speech Synthesis API** – Text-to-speech output on mobile
 - **HTML, CSS, JavaScript** – Frontend interface
+- **ngrok** – Secure tunneling for mobile access
+- **Vosk Speech Recognition** – Offline voice recognition
 
 ---
 
 ## 🔍 Google Technology Used
-- **Google Speech Recognition API** is used to accurately convert real-time voice input into text, enabling reliable and fast emergency detection.
+
+- **Google Speech Recognition (Web Speech API)** is used in the browser to accurately convert real-time voice input into text, enabling reliable emergency detection on mobile devices.
+
+---
+
+## 📱 Mobile-Friendly Implementation
+
+This project is fully **mobile compatible** and works directly inside a mobile browser.
+
+### How mobile support is achieved:
+- Voice input is captured using the **browser’s Web Speech API**
+- Emergency text is sent to the Flask backend
+- The backend processes the emergency and returns a response
+- The response is spoken aloud using **browser-based Text-to-Speech**
+
+This design ensures:
+- No device-level microphone access issues
+- Smooth performance on Android mobile browsers
+
+---
+
+## 🌐 ngrok Integration (For Mobile Access)
+
+During development and demonstration, **ngrok** is used to expose the local Flask server securely to the internet.
+
+### Why ngrok?
+- Enables **HTTPS**, which is required for browser speech recognition
+- Allows access on mobile devices without Wi-Fi limitations
+- Ideal for live testing
+
+### Using ngrok:
+```bash
+ngrok http 5000
+````
+
+The generated HTTPS URL is opened in the mobile browser to use the application with full voice support.
+
+---
+
+## 🏗️ System Architecture
+
+```
+📱 Mobile Browser
+   ↓
+Web Speech API (Speech-to-Text)
+   ↓
+Flask Backend (Emergency Logic)
+   ↓
+JSON Response
+   ↓
+Mobile Browser (Text-to-Speech Output)
+```
+
+This architecture ensures full mobile usability and low latency.
 
 ---
 
 ## 📁 Project Structure
-```
 
+```
 GCELT-hackathon/
 │
 ├── emergency_assistant.py
@@ -59,19 +124,19 @@ GCELT-hackathon/
 │   └── script.js
 │
 └── templates/
-└── index.html
+    └── index.html
+```
 
-````
+---
 
-## ▶️ How to Run the Project 
-Follow the steps below to set up and run the project locally.
-
+## ▶️ How to Run the Project
 
 ### 1️⃣ Clone the Repository
+
 ```bash
 git clone https://github.com/SharmisthaHalder57/GCELT-hackathon.git
 cd GCELT-hackathon
-````
+```
 
 ---
 
@@ -90,13 +155,6 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-> ⚠️ If `pyaudio` installation fails on Windows:
-
-```bash
-pip install pipwin
-pipwin install pyaudio
-```
-
 ---
 
 ### 4️⃣ Run the Application
@@ -105,56 +163,61 @@ pipwin install pyaudio
 python emergency_assistant.py
 ```
 
-Open browser:
-
-```
-http://127.0.0.1:5000/
-```
-
 ---
 
+### 5️⃣ Mobile Access (Available)
+
+```bash
+ngrok http 5000
+```
+
+Open the generated **HTTPS ngrok URL** on your mobile browser.
+
+---
 
 ## 🎤 Sample Voice Commands
 
-* “There is a fire”
-* “Someone is bleeding”
-* “A person fainted”
-* “Road accident happened”
+* “Fire”
+* “Bleeding”
+* “Accident”
+* “Faint”
+* “Chest pain”
+* “Burn”
+* “Breathing”
+* "Seizure"
+* "Poison"
 
 ---
-
 
 ## 🚀 Future Enhancements
 
 * Multilingual support (Hindi and regional languages)
 * Automatic emergency calling
-* Location sharing using Google Maps API
-* Mobile application version
-* AI-based severity analysis
+* Google Maps integration for nearby hospitals and emergency location
+* Cloud deployment (replace ngrok)
+* Mobile app version (Offline)
 
 ---
-
 
 ## 👩‍💻 Developed By
 
 ### 🧑‍💼 Team Leader & Contributor
-- **Sharmistha Halder**  
-  *Role:* Team Leader, Backend Development, Project Design & Integration  
+
+* **Sharmistha Halder**
+  *Role:* Team Leader, Backend Development, System Architecture & Integration
 
 ### 👩‍💻 Contributors
 
-- **Fiza Tasnim**
-   *Role:* Frontend Development & UI Support  
+* **Fiza Tasnim**
+  *Role:* Frontend Development, UI Support, Backend(Open source- Vosk Model)
 
-- **Divya Mondal** 
-   *Role:* Research, Documentation & Feature Ideation  
+* **Divya Mondal**
+  *Role:* Research, Documentation & Feature Ideation
 
-- **Srineeja Bhowmick**  
-   *Role:* Testing, Debugging & Feature Validation  
+* **Srineeja Bhowmick**
+  *Role:* Testing, Debugging & Feature Validation
 
 ---
-
-
 
 ## 📜 License
 
