@@ -11,23 +11,23 @@ def get_emergency_response(text):
     text = text.lower()
 
     if "fire" in text:
-        return "Fire detected. Move away immediately. Crawl low and exit safely."
+        return  "Fire detected. Move away immediately. Crawl low under smoke, cover your nose with a cloth, and exit the area safely."
     elif "bleeding" in text or "blood" in text:
-        return "Bleeding detected. Apply firm pressure using a clean cloth."
+        return    "Bleeding detected. Apply firm pressure on the wound using a clean cloth. If bleeding does not stop, keep pressure and seek medical help."
     elif "accident" in text:
-        return "Accident detected. Do not move injured person. Call emergency services."
+        return "Accident detected. Ensure your safety first. Do not move the injured person unless there is danger. Call emergency services immediately."
     elif "faint" in text or "unconscious" in text:
-        return "Person unconscious. Lay flat, raise legs, and check breathing."
+        return "Person appears unconscious. Lay them flat on their back, raise their legs slightly, and check for breathing. Call emergency services if they do not regain consciousness."
     elif "breathing" in text:
-        return "Breathing difficulty detected. Sit upright and seek help."
+        return "Breathing difficulty detected. Help the person sit upright. Loosen tight clothing and ensure fresh air. Seek emergency medical help if breathing does not improve"
     elif "chest pain" in text:
-        return "Chest pain detected. Keep person calm and call emergency services."
+        return "Chest pain detected. Have the person sit down and stay calm. Do not allow physical activity. Call emergency services immediately."
     elif "burn" in text:
-        return "Burn detected. Cool area under running water for 10 minutes."
+        return "Burn detected. Cool area under running water for at least 10 minutes. Do not apply ice or ointments. Cover loosely and seek medical help."
     elif "seizure" in text:
-        return "Seizure detected. Clear nearby objects. Do not restrain."
+        return "Seizure detected. Clear nearby objects to prevent injury. Do not restrain the person or put anything in their mouth. Call emergency services if the seizure lasts longer than five minutes."
     elif "poison" in text:
-        return "Possible poisoning detected. Do not induce vomiting."
+        return "Possible poisoning detected. Do not induce vomiting.If the substance is known, inform medical professionals. Seek emergency help immediately"
     else:
         return "Emergency not recognized. Please repeat."
 
