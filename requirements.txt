@@ -1,4 +1,1 @@
 Flask
-SpeechRecognition
-pyttsx3
-pyaudio

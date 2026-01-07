@@ -1,4 +1,5 @@
 from flask import Flask, render_template, request, jsonify
+import os
 
 app = Flask(__name__)
 
@@ -32,13 +33,11 @@ def get_emergency_response(text):
 
 @app.route("/process", methods=["POST"])
 def process():
-    data = request.json
+    data = request.get_json()
     text = data.get("text", "")
     response = get_emergency_response(text)
-
-    return jsonify({
-        "response": response
-    })
+    return jsonify({"response": response})
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
