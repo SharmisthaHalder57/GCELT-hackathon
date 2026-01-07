@@ -202,6 +202,7 @@ python emergency_assistant.py
 ### 🧑‍💼 Team Leader & Core Contributor
 
 **Sharmistha Halder**
+
 *Role:* Team Leader, Backend Development, End-to-End Cloud Deployment (Render), System Architecture & Integration
 
 ---
@@ -209,12 +210,15 @@ python emergency_assistant.py
 ### 👩‍💻 Contributors
 
 * **Fiza Tasnim**
+
   *Role:* Frontend Development, UI Support, Backend Research (Vosk Model)
 
 * **Divya Mondal**
+
   *Role:* Research, Documentation & Feature Ideation
 
 * **Srineeja Bhowmick**
+
   *Role:* Testing, Debugging & Feature Validation
 
 ---
