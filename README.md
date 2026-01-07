@@ -1,6 +1,6 @@
-# 🚨 Smart Emergency Voice Assistant
+# 🚨S.E.V.A (Smart Emergency Voice Assistant)
 
-A **Mobile-Friendly Smart Emergency Voice Assistant** that enables users to speak an emergency situation and instantly receive first-aid and emergency guidance.  
+A **Mobile-Friendly S.E.V.A (Smart Emergency Voice Assistant)** that enables users to speak an emergency situation and instantly receive first-aid and emergency guidance.  
 The system is designed to work seamlessly on **mobile browsers** and was developed as part of an **Open Innovation Hackathon**.
 
 ---
@@ -14,14 +14,16 @@ Typing, reading, and deciding under stress causes delays, which can worsen the s
 
 ## 💡 Solution
 
-The Smart Emergency Voice Assistant provides a **hands-free, voice-based solution** that:
+The S.E.V.A (Smart Emergency Voice Assistant) provides a **hands-free, voice-based solution** that:
 
 - Captures emergency input through **voice**
 - Identifies the type of emergency
 - Provides **instant first-aid instructions**
 - Speaks the response aloud for quick action
 - Works smoothly on **mobile browsers**
-- Can be accessed remotely using **ngrok**
+- Can be accessed remotely using the provided link on browser
+   ## Live Demo
+🔗 https://gcelt-hackathon.onrender.com
 
 This significantly reduces response time and helps users take the right action during critical moments.
 
@@ -35,7 +37,7 @@ This significantly reduces response time and helps users take the right action d
 - 📱 Fully mobile-friendly web interface  
 - 🌐 Flask-based backend  
 - ⚡ Real-time response system  
-- 🔐 Secure mobile access using **ngrok (HTTPS)**  
+- 🔐 Secure mobile access using the link 
 
 ---
 
@@ -46,7 +48,6 @@ This significantly reduces response time and helps users take the right action d
 - **Google Speech Recognition (Browser Web Speech API)** – Voice-to-text on mobile
 - **Speech Synthesis API** – Text-to-speech output on mobile
 - **HTML, CSS, JavaScript** – Frontend interface
-- **ngrok** – Secure tunneling for mobile access
 - **Vosk Speech Recognition** – Offline voice recognition
 
 ---
@@ -73,23 +74,6 @@ This design ensures:
 
 ---
 
-## 🌐 ngrok Integration (For Mobile Access)
-
-During development and demonstration, **ngrok** is used to expose the local Flask server securely to the internet.
-
-### Why ngrok?
-- Enables **HTTPS**, which is required for browser speech recognition
-- Allows access on mobile devices without Wi-Fi limitations
-- Ideal for live testing
-
-### Using ngrok:
-```bash
-ngrok http 5000
-````
-
-The generated HTTPS URL is opened in the mobile browser to use the application with full voice support.
-
----
 
 ## 🏗️ System Architecture
 
@@ -167,12 +151,7 @@ python emergency_assistant.py
 
 ### 5️⃣ Mobile Access (Available)
 
-```bash
-ngrok http 5000
-```
-
-Open the generated **HTTPS ngrok URL** on your mobile browser.
-
+🔗 https://gcelt-hackathon.onrender.com
 ---
 
 ## 🎤 Sample Voice Commands
