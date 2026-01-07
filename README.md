@@ -1,84 +1,100 @@
-# 🚨S.E.V.A (Smart Emergency Voice Assistant)
+# 🚨 S.E.V.A — Smart Emergency Voice Assistant
 
-A **Mobile-Friendly S.E.V.A (Smart Emergency Voice Assistant)** that enables users to speak an emergency situation and instantly receive first-aid and emergency guidance.  
-The system is designed to work seamlessly on **mobile browsers** and was developed as part of an **Open Innovation Hackathon**.
+**S.E.V.A (Smart Emergency Voice Assistant)** is a **free-to-use, browser-based emergency assistance system** designed to support people during the **critical “golden time” before an ambulance or medical help arrives**.
+During this short but vital window, taking the **correct first-aid steps** can significantly reduce risks and **save lives**.
+
+S.E.V.A enables users to **speak an emergency situation** and instantly receive **accurate, voice-guided first-aid instructions**, working seamlessly on **both mobile and laptop browsers**.
 
 ---
 
 ## 🧩 Problem Statement
 
-During emergency situations, people often panic and are unable to quickly search for correct first-aid steps or emergency actions.  
-Typing, reading, and deciding under stress causes delays, which can worsen the situation and lead to serious consequences.
+In medical and accidental emergencies, the **golden time before professional help arrives** is extremely important.
+However, during this phase:
+
+* People panic and struggle to think clearly
+* Searching online or reading instructions takes time
+* Incorrect or delayed actions increase risk and severity
+
+This delay during the golden period can lead to **avoidable complications or loss of life**.
 
 ---
 
 ## 💡 Solution
 
-The S.E.V.A (Smart Emergency Voice Assistant) provides a **hands-free, voice-based solution** that:
+S.E.V.A provides a **hands-free, voice-based emergency guidance system** focused on **immediate action during the golden time**.
 
-- Captures emergency input through **voice**
-- Identifies the type of emergency
-- Provides **instant first-aid instructions**
-- Speaks the response aloud for quick action
-- Works smoothly on **mobile browsers**
-- Can be accessed remotely using the provided link on browser
-   ## Live Demo
-🔗 https://gcelt-hackathon.onrender.com
+The system:
 
-This significantly reduces response time and helps users take the right action during critical moments.
+* Accepts emergency input through **voice**
+* Quickly identifies the emergency type
+* Provides **correct first-aid steps**
+* Speaks the response aloud for faster understanding
+* Works on **mobile and laptop browsers**
+* Is accessible anywhere using a **permanent cloud link**
+
+### 🔴 Live Demo (Permanent Link)
+
+🔗 **[https://gcelt-hackathon.onrender.com](https://gcelt-hackathon.onrender.com)**
+
+By reducing reaction time and eliminating the need to read or type, S.E.V.A helps users take the **right action at the right moment**.
 
 ---
 
 ## ✨ Key Features
 
-- 🎙️ Voice-based emergency detection  
-- 🧠 Emergency type recognition (Fire, Bleeding, Accident, Fainting, Burns, Seizure, Poisoning, Chest Pain, etc.)  
-- 🔊 Text-to-Speech emergency instructions  
-- 📱 Fully mobile-friendly web interface  
-- 🌐 Flask-based backend  
-- ⚡ Real-time response system  
-- 🔐 Secure mobile access using the link 
+* 🎙️ Voice-based emergency input for hands-free use
+* 🧠 Emergency recognition for quick golden-time response
+  *(Fire, Bleeding, Accident, Fainting, Burns, Seizure, Poisoning, Chest Pain, Breathing issues, etc.)*
+* 🔊 Voice-guided first-aid instructions
+* 📱 Fully mobile-friendly and browser-based
+* 💻 Works on both laptop and mobile browsers
+* 🌐 Flask-powered backend logic
+* ⚡ Real-time response for time-critical situations
+* 🔐 Secure HTTPS cloud deployment
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **Python**
-- **Flask** – Backend framework
-- **Google Speech Recognition (Browser Web Speech API)** – Voice-to-text on mobile
-- **Speech Synthesis API** – Text-to-speech output on mobile
-- **HTML, CSS, JavaScript** – Frontend interface
-- **Vosk Speech Recognition** – Offline voice recognition
+* **Python**
+* **Flask** – Backend framework
+* **Web Speech API (Google Speech Recognition)** – Voice-to-text in browser
+* **Speech Synthesis API** – Text-to-speech voice guidance
+* **HTML, CSS, JavaScript** – Frontend interface
+* **Vosk Speech Recognition** – Offline speech recognition (research & experimentation)
 
 ---
 
 ## 🔍 Google Technology Used
 
-- **Google Speech Recognition (Web Speech API)** is used in the browser to accurately convert real-time voice input into text, enabling reliable emergency detection on mobile devices.
+* **Google Speech Recognition (Web Speech API)** is used in the browser to convert real-time voice input into text, enabling fast and reliable emergency detection during the **critical golden period** on both mobile and desktop devices.
 
 ---
 
-## 📱 Mobile-Friendly Implementation
+## 📱 Cross-Platform & Mobile-Friendly Design
 
-This project is fully **mobile compatible** and works directly inside a mobile browser.
+S.E.V.A is designed to be **instantly accessible** during emergencies without installing any app.
 
-### How mobile support is achieved:
-- Voice input is captured using the **browser’s Web Speech API**
-- Emergency text is sent to the Flask backend
-- The backend processes the emergency and returns a response
-- The response is spoken aloud using **browser-based Text-to-Speech**
+### How golden-time support is achieved:
 
-This design ensures:
-- No device-level microphone access issues
-- Smooth performance on Android mobile browsers
+* Voice input is captured using the **browser’s Web Speech API**
+* Emergency text is sent to the Flask backend
+* The backend determines the correct first-aid response
+* Instructions are spoken aloud using **browser-based Text-to-Speech**
+
+This ensures:
+
+* Faster response during emergencies
+* Minimal user interaction
+* Smooth performance on **Android mobile browsers and laptops**
 
 ---
-
 
 ## 🏗️ System Architecture
 
 ```
-📱 Mobile Browser
+📱 Browser (Mobile / Laptop)
    ↓
 Web Speech API (Speech-to-Text)
    ↓
@@ -86,10 +102,10 @@ Flask Backend (Emergency Logic)
    ↓
 JSON Response
    ↓
-Mobile Browser (Text-to-Speech Output)
+Browser Speech Synthesis (Voice Output)
 ```
 
-This architecture ensures full mobile usability and low latency.
+This architecture is optimized for **low latency**, ensuring critical guidance is delivered during the **golden time window**.
 
 ---
 
@@ -113,7 +129,7 @@ GCELT-hackathon/
 
 ---
 
-## ▶️ How to Run the Project
+## ▶️ How to Run the Project Locally
 
 ### 1️⃣ Clone the Repository
 
@@ -124,7 +140,7 @@ cd GCELT-hackathon
 
 ---
 
-### 2️⃣ Create and Activate Virtual Environment
+### 2️⃣ Create & Activate Virtual Environment
 
 ```bash
 python -m venv .venv
@@ -149,9 +165,12 @@ python emergency_assistant.py
 
 ---
 
-### 5️⃣ Mobile Access (Available)
+### 5️⃣ Access via Browser
 
-🔗 https://gcelt-hackathon.onrender.com
+* Local: `http://localhost:10000`
+* Cloud (Permanent):
+  🔗 **[https://gcelt-hackathon.onrender.com](https://gcelt-hackathon.onrender.com)**
+
 ---
 
 ## 🎤 Sample Voice Commands
@@ -162,9 +181,9 @@ python emergency_assistant.py
 * “Faint”
 * “Chest pain”
 * “Burn”
-* “Breathing”
-* "Seizure"
-* "Poison"
+* “Breathing problem”
+* “Seizure”
+* “Poison”
 
 ---
 
@@ -172,23 +191,25 @@ python emergency_assistant.py
 
 * Multilingual support (Hindi and regional languages)
 * Automatic emergency calling
-* Google Maps integration for nearby hospitals and emergency location
-* Cloud deployment (replace ngrok)
-* Mobile app version (Offline)
+* Google Maps integration for nearby hospitals
+* Location-based emergency response
+* Offline-capable mobile app version
 
 ---
 
 ## 👩‍💻 Developed By
 
-### 🧑‍💼 Team Leader & Contributor
+### 🧑‍💼 Team Leader & Core Contributor
 
-* **Sharmistha Halder**
-  *Role:* Team Leader, Backend Development, System Architecture & Integration
+**Sharmistha Halder**
+*Role:* Team Leader, Backend Development, End-to-End Cloud Deployment (Render), System Architecture & Integration
+
+---
 
 ### 👩‍💻 Contributors
 
 * **Fiza Tasnim**
-  *Role:* Frontend Development, UI Support, Backend(Open source- Vosk Model)
+  *Role:* Frontend Development, UI Support, Backend Research (Vosk Model)
 
 * **Divya Mondal**
   *Role:* Research, Documentation & Feature Ideation
@@ -201,6 +222,6 @@ python emergency_assistant.py
 ## 📜 License
 
 This project is licensed under the **MIT License**.
-You are free to use, modify, and distribute this project with proper attribution.
+Free to use, modify, and distribute with proper attribution.
 
-```
+---
